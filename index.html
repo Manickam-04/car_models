@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VORTEX | Hypercars of the Future</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Fixed Background Rotating Car -->
+    <div id="car-bg-container">
+        <img src="assets/hero_car.png" alt="Hero Supercar" id="rotating-car">
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">VORTEX</div>
+        <ul class="nav-links">
+            <li><a href="#home">Models</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#showcase">Showcase</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Carousel hero section -->
+    <header id="home" class="hero-carousel">
+        <div class="carousel-slide active" style="background-image: url('assets/carousel_1.png');">
+            <div class="carousel-content">
+                <h1 class="reveal-text">Unleash the Beast</h1>
+                <p class="reveal-delay">Experience unmatched power and elegance.</p>
+                <a href="#showcase" class="btn reveal-delay-2">Discover Models</a>
+            </div>
+        </div>
+        <div class="carousel-slide" style="background-image: url('assets/carousel_2.png');">
+            <div class="carousel-content">
+                <h1 class="reveal-text">Aerodynamics Perfected</h1>
+                <p class="reveal-delay">Cutting-edge design meets raw performance.</p>
+                <a href="#showcase" class="btn reveal-delay-2">View Engineering</a>
+            </div>
+        </div>
+        <div class="carousel-slide" style="background-image: url('assets/carousel_3.png');">
+            <div class="carousel-content">
+                <h1 class="reveal-text">Luxury Redefined</h1>
+                <p class="reveal-delay">Bespoke interiors crafted for champions.</p>
+                <a href="#contact" class="btn reveal-delay-2">Inquire Now</a>
+            </div>
+        </div>
+        
+        <!-- Controls -->
+        <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+        <div class="carousel-indicators">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+        </div>
+    </header>
+
+    <!-- Team Section -->
+    <section id="team" class="team-section">
+        <div class="container section-header fade-up">
+            <h2>The Minds Behind VORTEX</h2>
+            <p>Our visionary team pushing the boundaries of automotive engineering.</p>
+        </div>
+        <div class="container team-grid">
+            <div class="team-card fade-up">
+                <div class="img-wrapper">
+                    <img src="assets/team_1.png" alt="Chief Designer">
+                </div>
+                <div class="team-info">
+                    <h3>Adrian Vane</h3>
+                    <span>Chief Designer</span>
+                </div>
+            </div>
+            <div class="team-card fade-up delay-1">
+                <div class="img-wrapper">
+                    <img src="assets/team_2.png" alt="Lead Engineer">
+                </div>
+                <div class="team-info">
+                    <h3>Elena Rostova</h3>
+                    <span>Lead Aerodynamics Engineer</span>
+                </div>
+            </div>
+            <div class="team-card fade-up delay-2">
+                <div class="img-wrapper">
+                    <img src="assets/team_3.png" alt="CEO">
+                </div>
+                <div class="team-info">
+                    <h3>Marcus Sterling</h3>
+                    <span>CEO & Founder</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcase Section -->
+    <section id="showcase" class="showcase-section">
+        <div class="container section-header fade-up">
+            <h2>Engineering Masterpieces</h2>
+            <p>Discover our lineup of track-focused and luxury grand tourers.</p>
+        </div>
+        <div class="showcase-grid">
+            <div class="showcase-item fade-up">
+                <div class="showcase-img" style="background-image: url('assets/showcase_1.png');"></div>
+                <div class="showcase-overlay">
+                    <h3>VORTEX Apex</h3>
+                    <p>Track-focused hypercar</p>
+                    <a href="#" class="view-btn">Explore</a>
+                </div>
+            </div>
+            <div class="showcase-item fade-up">
+                <div class="showcase-img" style="background-image: url('assets/showcase_2.png');"></div>
+                <div class="showcase-overlay">
+                    <h3>VORTEX Stealth</h3>
+                    <p>Matte-black aerodynamic beauty</p>
+                    <a href="#" class="view-btn">Explore</a>
+                </div>
+            </div>
+            <div class="showcase-item fade-up">
+                <div class="showcase-img" style="background-image: url('assets/showcase_3.png');"></div>
+                <div class="showcase-overlay">
+                    <h3>VORTEX GT</h3>
+                    <p>Luxurious Grand Tourer</p>
+                    <a href="#" class="view-btn">Explore</a>
+                </div>
+            </div>
+            <div class="showcase-item fade-up">
+                <div class="showcase-img" style="background-image: url('assets/showcase_4.png');"></div>
+                <div class="showcase-overlay">
+                    <h3>VORTEX Electron</h3>
+                    <p>Next-gen electric supercar</p>
+                    <a href="#" class="view-btn">Explore</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Background Car Unobstructed View Space -->
+    <div style="height: 80vh; width: 100%; pointer-events: none;"></div>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>VORTEX</h2>
+                <p>Crafting the pinnacle of automotive performance and luxury.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#models">Models</a></li>
+                    <li><a href="#team">Team</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>Connect</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 VORTEX Automotive. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
